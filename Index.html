@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08090b">
+<title>JESWANTH MEN'S WEAR | Review Assistant</title>
+<style>
+:root{--bg:#08090b;--panel:#121418;--silver:#d9dde3;--muted:#9ba3ad;--gold:#d5b56b;--line:#30343b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% 0,#242932 0,#08090b 55%);color:#f5f6f7;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;min-height:100vh}
+main{width:min(100% - 28px,560px);margin:28px auto 48px}.brand{text-align:center;padding:24px 12px 18px;border-bottom:1px solid var(--line)}
+.brand h1{margin:0;font-size:clamp(27px,7vw,39px);letter-spacing:.13em;color:var(--silver)}.brand p{margin:4px 0 0;letter-spacing:.32em;color:var(--gold);font-size:12px}
+.tag{text-align:center;color:var(--muted);font-size:12px;letter-spacing:.16em;margin:18px 0 8px}
+h2{text-align:center;font-size:25px;line-height:1.2;margin:8px 0 10px}.intro{text-align:center;color:#c0c5cc;margin:0 auto 20px;max-width:420px}
+.card{background:linear-gradient(145deg,#171a20,#101216);border:1px solid #343941;border-radius:20px;padding:20px;margin:16px 0;box-shadow:0 16px 44px #0008}
+label{display:block;font-weight:650;margin:14px 0 7px;color:#e6e8eb}
+input,textarea,select{width:100%;border:1px solid #414751;background:#090b0e;color:white;border-radius:12px;padding:13px;font:inherit;outline:none}
+textarea{min-height:92px;resize:vertical}input:focus,textarea:focus,select:focus{border-color:var(--gold)}
+.choices{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.choice{border:1px solid #454b55;border-radius:12px;padding:12px;text-align:center;background:#0c0f13;cursor:pointer;color:#e9ebee}.choice input{width:auto;margin-right:6px;accent-color:var(--gold)}
+button,.primary{width:100%;border:0;border-radius:12px;padding:14px 16px;background:linear-gradient(90deg,#e0c47d,#b8964d);color:#111;font-weight:800;font-size:15px;cursor:pointer;text-decoration:none;display:block;text-align:center;margin-top:14px}
+.secondary{background:#242a32;color:#f3f4f5;border:1px solid #4a515b}
+#draft{min-height:140px}.note{font-size:12px;color:var(--muted);margin-top:12px}.qrwrap{text-align:center;padding:12px}.qrwrap img{width:190px;height:190px;max-width:70%;background:white;padding:8px;border-radius:12px}.small{font-size:13px;color:#c4c9d0}.footer{text-align:center;color:#737b86;font-size:12px;margin-top:25px}
+@media(min-width:520px){main{margin-top:42px}.card{padding:24px}}
+</style>
+</head>
+<body>
+<main>
+<header class="brand"><h1>JESWANTH</h1><p>MEN'S WEAR</p></header>
+<div class="tag">YOUR EXPERIENCE MATTERS</div>
+<h2>Share your shopping experience</h2>
+<p class="intro">A few honest words help other shoppers and help us improve. Your feedback is always your choice.</p>
+<section class="card">
+<label for="experience">How was your experience?</label>
+<select id="experience">
+<option value="">Choose one</option>
+<option>Great</option><option>Good</option><option>Okay</option><option>Could be better</option>
+</select>
+<label for="detail">What would you like to mention? (optional)</label>
+<textarea id="detail" maxlength="220" placeholder="For example: clothing quality, collection, price, staff service, or fit..."></textarea>
+<button id="make">Create my short review draft</button>
+<label for="draft">Your editable review draft</label>
+<textarea id="draft" placeholder="Your draft will appear here. Edit it so it reflects your real experience." maxlength="500"></textarea>
+<button class="secondary" id="copy">Copy review text</button>
+<a class="primary" id="google" href="https://g.page/r/CaTz956fPDUVEBE/review" target="_blank" rel="noopener">Continue to Google Reviews</a>
+<p class="note">Your review is not posted automatically. Please check and edit the draft, then decide whether to publish it on Google. All customers can leave positive, neutral, or negative feedback.</p>
+</section>
+<section class="card qrwrap">
+<h3 style="margin:0 0 8px">Scan to share your feedback</h3>
+<img alt="QR code linking to Google Reviews" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAV4AAAFeCAIAAABCSeBNAAAGeElEQVR4nO3dQW4bSRAAwdXC//+y9uoFEnNpl7uGirhrRIpUog+F6q/v7+9/AP7v39svANhIGoAgDUCQBiBIAxCkAQjSAARpAII0AEEagCANQJAGIEgDEKQBCNIABGkAgjQAQRqAIA1AkAYgSAMQpAEI0gAEaQCCNABBGoAgDUCQBiBIAxB+zT366+tr7uFXPN8q/vx+T372xNxrfrbzyT/tO3nCqQEI0gAEaQCCNABBGoAgDUCQBiBIAxCkAQiD05DP5qa4TpxMy528o52zknNPnpuVPPF538kTTg1AkAYgSAMQpAEI0gAEaQCCNABBGoAgDUC4Ng357I3zf3M7C3fuaJz7vTs3OL7xO3nCqQEI0gAEaQCCNABBGoAgDUCQBiBIAxCkAQhLpyHfaOdM27PPm1nkT3FqAII0AEEagCANQJAGIEgDEKQBCNIABGkAgmnIv2Tn3dAn5mYlTWFu4NQABGkAgjQAQRqAIA1AkAYgSAMQpAEI0gCEpdOQb5wO3Hnb9dxk4dzPnryjOW/8Tp5wagCCNABBGoAgDUCQBiBIAxCkAQjSAARpAMK1aUgb/n43d2P1ztnBW5OUJ0/+aZwagCANQJAGIEgDEKQBCNIABGkAgjQAQRqAMDgN+dN26e2cO9zp1nznG/9Wtzg1AEEagCANQJAGIEgDEKQBCNIABGkAgjQA4WtuPuyN+w5PtgPu3Ep461W9ce5w513nt/4XnBqAIA1AkAYgSAMQpAEI0gAEaQCCNABBGoDw43ZD7px4uzWzuPNu6LkpzFvvd+ereubUAARpAII0AEEagCANQJAGIEgDEKQBCNIAhMFpyJ37Hef28M09+dbmyJ1TenN8Cr9zagCCNABBGoAgDUCQBiBIAxCkAQjSAARpAMLSm7JPnnxibi7t8ybtbu3+fOOt4jv3pD5zagCCNABBGoAgDUCQBiBIAxCkAQjSAARpAMLgNOSJnXOHtyY4P29ydO5nn33e9Ofcq3JqAII0AEEagCANQJAGIEgDEKQBCNIABGkAwrWbsp+9ceLtjZN2J1OJt+YdP28L484byZ0agCANQJAGIEgDEKQBCNIABGkAgjQAQRqAMDgN+Wzn3OHOJ5/M/81NB+58v3PmXtWtW9SfOTUAQRqAIA1AkAYgSAMQpAEI0gAEaQCCNABh8Kbsz9v/t/MG5xM7bxU/sfOb80ZODUCQBiBIAxCkAQjSAARpAII0AEEagCANQLi2G/LE3JzliVu7A5/d2nb50z6jObdes1MDEKQBCNIABGkAgjQAQRqAIA1AkAYgSAMQBndDnvi8rYS3zE1S3toq+mzntsu574ZpSOCvkgYgSAMQpAEI0gAEaQCCNABBGoAgDUAY3A25cyvhiedX9XlzpXO/99amzLlZyc+7Rd2pAQjSAARpAII0AEEagCANQJAGIEgDEKQBCB+4G/LZG+fSTmb4dv7ss523bD/b+X90wqkBCNIABGkAgjQAQRqAIA1AkAYgSAMQpAEIg9OQt3ZD3ror+Y2ThbfsnGicc+vTP+HUAARpAII0AEEagCANQJAGIEgDEKQBCNIAhKW7Id/ojRsNn+2c/rw1O3hrX+mt9+vUAARpAII0AEEagCANQJAGIEgDEKQBCNIAhF9zj9454Xfi1uTord978gnunA2dmyz8vKlipwYgSAMQpAEI0gAEaQCCNABBGoAgDUCQBiAMTkM+2zk9tvMe7RM75/9uTcp+3rdujlMDEKQBCNIABGkAgjQAQRqAIA1AkAYgSAMQrk1DPrt1K/EtOzcpPrs1Ofps51/j+f3u/HydGoAgDUCQBiBIAxCkAQjSAARpAII0AEEagLB0GvLzvPGW7bltl2/cDXnr3vBbnBqAIA1AkAYgSAMQpAEI0gAEaQCCNABBGoBgGvKPubXP8taE361btufc+mu4KRt4DWkAgjQAQRqAIA1AkAYgSAMQpAEI0gCEpdOQO6flnt3ahrhzhm/uE9y5Z3HupuxbnBqAIA1AkAYgSAMQpAEI0gAEaQCCNABBGoDwdWtq7Y3mbo6es/NTuDU5+sY9mre+V04NQJAGIEgDEKQBCNIABGkAgjQAQRqAIA1AGJyGBN7LqQEI0gAEaQCCNABBGoAgDUCQBiBIAxCkAQjSAARpAII0AEEagCANQJAGIEgDEKQBCNIABGkAgjQAQRqAIA1AkAYgSAMQpAEI0gAEaQCCNABBGoDwH6XPSMVwFTxWAAAAAElFTkSuQmCC">
+<p class="small">JESWANTH MEN'S WEAR · Google Reviews</p>
+<a class="primary" href="https://g.page/r/CaTz956fPDUVEBE/review" target="_blank" rel="noopener">Open Google Review page</a>
+</section>
+<p class="footer">Made for JESWANTH MEN'S WEAR · Free standalone page</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+$('make').addEventListener('click',()=>{
+ const exp=$('experience').value;
+ const detail=$('detail').value.trim().replace(/[<>]/g,'');
+ if(!exp){$('experience').focus();alert('Please select how your experience was.');return;}
+ let first={
+  'Great':"I had a great shopping experience at JESWANTH MEN'S WEAR.",
+  'Good':"I had a good shopping experience at JESWANTH MEN'S WEAR.",
+  'Okay':"My shopping experience at JESWANTH MEN'S WEAR was okay.",
+  'Could be better':"My shopping experience at JESWANTH MEN'S WEAR could have been better."
+ }[exp];
+ $('draft').value=first+(detail?' '+detail.replace(/[.!?]*$/,'')+'.':'');
+ $('draft').focus();
+});
+$('copy').addEventListener('click',async()=>{
+ const t=$('draft').value.trim();if(!t){alert('Create or write your review first.');return;}
+ try{await navigator.clipboard.writeText(t);$('copy').textContent='Copied!';setTimeout(()=>$('copy').textContent='Copy review text',1600);}
+ catch(e){$('draft').select();document.execCommand('copy');alert('Review text copied.');}
+});
+</script>
+</body></html>
