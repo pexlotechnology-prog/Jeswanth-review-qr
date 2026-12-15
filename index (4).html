@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jeswanth Men's Fashion – Review Assistant</title>
+<meta name="theme-color" content="#000000">
+<meta name="description" content="Build your Google review for Jeswanth Men's Fashion from your real shopping experience.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23c9a24b' font-family='serif'%3EJ%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#000;--card:#111;--line:#2b2b2b;--ink:#e6e8eb;--dim:#9a9ea5;--gold:#c9a24b;--gold2:#e8cd8a}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 480px at 50% -80px,#221c0e,#000 70%) no-repeat,#000;color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:env(safe-area-inset-bottom)}
+h1,h2,.brand{font-family:"Didot","Bodoni MT","Playfair Display",Georgia,serif;font-weight:600;letter-spacing:.02em}
+header{text-align:center;padding:calc(22px + env(safe-area-inset-top)) 16px 10px;position:relative}
+.logo{width:84px;height:84px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;margin:0 auto 10px;overflow:hidden;background:#0d0d0d;animation:rise 1s cubic-bezier(.2,.8,.2,1) both}
+.logo img{width:100%;height:100%;object-fit:cover}
+.logo span{font:600 38px Georgia,serif;color:var(--gold)}
+.brand{font-size:1.35rem;margin:0;background:linear-gradient(90deg,#aeb2b8,#fff,#aeb2b8);-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1s .15s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.lang{position:absolute;right:12px;top:calc(12px + env(safe-area-inset-top));display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--dim);padding:8px 12px;font-size:.85rem;min-height:36px}
+.lang button[aria-pressed=true]{background:var(--gold);color:#000;font-weight:600}
+.bar{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.92);backdrop-filter:blur(8px);padding:calc(8px + env(safe-area-inset-top)) 16px 8px;border-bottom:1px solid var(--line)}
+.bar>div{max-width:720px;margin:auto}
+.track{height:4px;background:#222;border-radius:9px;overflow:hidden}
+.fill{height:100%;width:0;background:linear-gradient(90deg,#8a6d2b,var(--gold2));transition:width .4s}
+#ptxt{font-size:.8rem;color:var(--dim);margin-top:4px}
+main{max-width:720px;margin:auto;padding:14px 14px 60px}
+h1{font-size:1.6rem;text-align:center;margin:8px 0 4px}
+.sub{text-align:center;color:var(--dim);margin:0 0 18px}
+h2{font-size:1.2rem;color:var(--gold2);margin:26px 0 10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+summary{list-style:none;cursor:pointer;padding:14px;display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:1.3rem;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+.n{margin-left:auto;background:var(--gold);color:#000;border-radius:99px;font-size:.75rem;padding:1px 9px;display:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 12px 14px}
+.chip{position:relative}
+.chip input,.rad input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chip span,.rad span{display:block;padding:10px 14px;border:1px solid #3a3a3a;border-radius:10px;background:#0a0a0a;min-height:44px;transition:.2s}
+.chip input:checked+span,.rad input:checked+span{border-color:var(--gold);background:linear-gradient(135deg,#2b2209,#14110a);color:var(--gold2)}
+.chip input:checked+span::before{content:"✓ "}
+input:focus-visible+span,button:focus-visible,summary:focus-visible,textarea:focus-visible,a:focus-visible,input[type=text]:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+label.f{display:block;margin:12px 0 4px;color:var(--ink)}
+input[type=text],textarea{width:100%;background:#0a0a0a;color:var(--ink);border:1px solid #3a3a3a;border-radius:10px;padding:12px;font:inherit}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.rad{position:relative;flex:1 1 auto;text-align:center}
+.btn{border:0;border-radius:12px;padding:14px 18px;font:600 1rem system-ui;min-height:50px;cursor:pointer;transition:transform .15s,filter .2s}
+.btn:active{transform:scale(.97)}
+.gold{background:linear-gradient(135deg,#8a6d2b,var(--gold2));color:#000;width:100%}
+.ghost{background:none;border:1px solid #444;color:var(--ink)}
+.acts{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+.acts .ghost{flex:1}
+#out{display:none}
+.dr{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:12px}
+.dr .top{display:flex;justify-content:space-between;color:var(--dim);font-size:.82rem;margin-bottom:6px}
+.dr textarea{resize:none;overflow:hidden;min-height:90px;margin-bottom:10px}
+.hint,.note{color:var(--dim);font-size:.85rem}
+dialog{background:#0d0d0d;color:var(--ink);border:1px solid var(--gold);border-radius:16px;max-width:460px;width:calc(100% - 28px);padding:18px}
+dialog::backdrop{background:rgba(0,0,0,.8)}
+dialog textarea{height:130px;margin:10px 0;resize:none}
+.ok{color:#8fd694;font-weight:600}.bad{color:#f0a36b;font-weight:600}
+.ins{font-size:1.1rem;color:var(--gold2);margin:8px 0}
+a.btn{display:block;text-align:center;text-decoration:none}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,30px);background:var(--gold);color:#000;padding:10px 18px;border-radius:99px;opacity:0;transition:.3s;pointer-events:none;z-index:20;font-weight:600}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+footer{text-align:center;color:var(--dim);font-size:.8rem;padding:0 20px 30px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="lang" role="group" aria-label="Language"><button id="en" aria-pressed="true">EN</button><button id="ta" aria-pressed="false">தமிழ்</button></div>
+  <div class="logo"><img src="logo.png" alt="Jeswanth Men's Fashion logo" onerror="this.remove()"><span aria-hidden="true">J</span></div>
+  <p class="brand">JESWANTH MEN'S FASHION</p>
+</header>
+<div class="bar"><div><div class="track" role="progressbar" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0" id="pb"><div class="fill" id="pf"></div></div><div id="ptxt" aria-live="polite"></div></div></div>
+<main>
+  <h1 data-i="title"></h1>
+  <p class="sub" data-i="sub"></p>
+  <section aria-labelledby="h-cats"><h2 id="h-cats" data-i="cats"></h2><div id="cats"></div></section>
+  <section>
+    <fieldset style="border:0;padding:0;margin:14px 0 0"><legend class="f" data-i="rec"></legend>
+      <div class="row">
+        <label class="rad"><input type="radio" name="rec" value="yes"><span data-i="yes"></span></label>
+        <label class="rad"><input type="radio" name="rec" value="maybe"><span data-i="maybe"></span></label>
+        <label class="rad"><input type="radio" name="rec" value="no"><span data-i="no"></span></label>
+      </div>
+    </fieldset>
+    <fieldset style="border:0;padding:0;margin:14px 0 0"><legend class="f" data-i="len"></legend>
+      <div class="row" id="lens">
+        <label class="rad"><input type="radio" name="len" value="0" checked><span data-i="mixed"></span></label>
+        <label class="rad"><input type="radio" name="len" value="1"><span data-i="short"></span></label>
+        <label class="rad"><input type="radio" name="len" value="2"><span data-i="medium"></span></label>
+        <label class="rad"><input type="radio" name="len" value="3"><span data-i="long"></span></label>
+      </div>
+    </fieldset>
+  </section>
+  <div class="acts"><button class="btn gold" id="gen" data-i="gen"></button><button class="btn ghost" id="clr" data-i="clear"></button></div>
+  <p class="note" id="err" role="alert"></p>
+  <section id="out" aria-labelledby="h-out">
+    <h2 id="h-out" data-i="drafts"></h2>
+    <p class="hint" data-i="hint"></p>
+    <div id="drafts"></div>
+    <button class="btn ghost" id="regen" style="width:100%" data-i="regen"></button>
+  </section>
+</main>
+<footer><p data-i="priv"></p><p data-i="note"></p></footer>
+
+<dialog id="dlg" aria-labelledby="dt">
+  <p id="dt" class="ok"></p>
+  <p class="ins" data-i="instr"></p>
+  <textarea id="prev" readonly aria-label="Review preview"></textarea>
+  <a class="btn gold" id="go" target="_blank" rel="noopener" href="https://g.page/r/CaTz956fPDUVEBE/review" data-i="open"></a>
+  <p class="note" id="cd" aria-live="polite"></p>
+  <div class="acts"><button class="btn ghost" id="again" data-i="again"></button><button class="btn ghost" id="cls" data-i="close"></button></div>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+const REVIEW_URL="https://g.page/r/CaTz956fPDUVEBE/review";
+/* Categories: [title, subject, plural?, options]. Option suffix: + positive, = neutral, - negative */
+const CATS=[
+["Overall shopping experience","shopping experience",0,"excellent+|smooth+|enjoyable+|satisfying+|average=|disappointing-"],
+["Clothing quality","clothing quality",0,"excellent+|good+|durable+|average=|below my expectations-"],
+["Collection variety","collection",0,"wide+|impressive+|full of good designs+|average=|limited-"],
+["Trending collection","trending collection",0,"stylish+|trendy+|up to date+|average=|a bit outdated-"],
+["Fit and comfort","fit and comfort",0,"perfect+|comfortable+|good+|average=|not ideal-"],
+["Pricing","pricing",0,"reasonable+|fair+|affordable+|average=|on the higher side-"],
+["Staff behaviour","staff behaviour",0,"polite+|friendly+|respectful+|average=|disappointing-"],
+["Store cleanliness","store cleanliness",0,"spotless+|clean+|well maintained+|average=|in need of improvement-"]
+];
+const T={
+en:{title:"Share your experience",sub:"Select what applies to your visit. Honest feedback only: positive, neutral or negative.",cats:"Your experience",extra:"More details (optional)",q1:"What did you purchase?",q2:"Which product did you like?",q3:"What did you appreciate most?",q4:"Any additional comments?",rec:"Would you recommend this store?",yes:"Yes",maybe:"Maybe",no:"No",len:"Review length",mixed:"Mixed",short:"Short",medium:"Medium",long:"Long",gen:"Create review drafts",regen:"Regenerate drafts",clear:"Clear all",drafts:"Your review drafts",hint:"Edit any draft before you use it.",use:"Use This Review",prog:"areas selected",instr:"Tap the review box, paste your review, and submit.",open:"Open Google Reviews",again:"Copy again",close:"Close",copied:"Copied to clipboard",cfail:"Copy was blocked. Press and hold the text below, then choose Copy.",opening:"Opening Google Reviews in",priv:"Nothing is saved or sent anywhere. Drafts are created on your device, and you post the review yourself on Google.",note:"",empty:"Select at least one option first.",n:"drafts",short_:"Short",medium_:"Medium",long_:"Long",chars:"characters",none:"This draft is empty.",tcopied:"Copied!"},
+ta:{title:"உங்கள் அனுபவத்தைப் பகிருங்கள்",sub:"உங்கள் வருகைக்குப் பொருந்துவதைத் தேர்ந்தெடுக்கவும். நேர்மையான கருத்து மட்டும்: நல்லது, நடுநிலை அல்லது குறை.",cats:"உங்கள் அனுபவம்",extra:"கூடுதல் விவரங்கள் (விருப்பம்)",q1:"என்ன வாங்கினீர்கள்?",q2:"எந்தப் பொருள் பிடித்தது?",q3:"மிகவும் பாராட்டியது எது?",q4:"கூடுதல் கருத்துகள்?",rec:"இந்தக் கடையை பரிந்துரைப்பீர்களா?",yes:"ஆம்",maybe:"இருக்கலாம்",no:"இல்லை",len:"விமர்சன நீளம்",mixed:"கலவை",short:"சுருக்கம்",medium:"நடுத்தரம்",long:"நீளம்",gen:"விமர்சன வரைவுகளை உருவாக்கு",regen:"மீண்டும் உருவாக்கு",clear:"அனைத்தையும் அழி",drafts:"உங்கள் விமர்சன வரைவுகள்",hint:"பயன்படுத்தும் முன் எந்த வரைவையும் திருத்தலாம்.",use:"இந்த விமர்சனத்தைப் பயன்படுத்து",prog:"பகுதிகள் தேர்வு",instr:"விமர்சனப் பெட்டியைத் தட்டி, ஒட்டி (paste), சமர்ப்பிக்கவும்.",open:"Google விமர்சனங்களைத் திற",again:"மீண்டும் நகலெடு",close:"மூடு",copied:"நகலெடுக்கப்பட்டது",cfail:"நகலெடுக்க முடியவில்லை. கீழே உள்ள உரையை அழுத்திப் பிடித்து Copy தேர்ந்தெடுக்கவும்.",opening:"Google விமர்சனங்கள் திறக்கும் நேரம்",priv:"எதுவும் சேமிக்கப்படாது அல்லது அனுப்பப்படாது. வரைவுகள் உங்கள் சாதனத்திலேயே உருவாகும்; விமர்சனத்தை Google-இல் நீங்களே பதிவிடுவீர்கள்.",note:"விமர்சன வரைவுகள் ஆங்கிலத்தில் உருவாகும்.",empty:"குறைந்தது ஒரு தேர்வு அல்லது விவரத்தை உள்ளிடவும்.",chars:"எழுத்துகள்",none:"இந்த வரைவு காலியாக உள்ளது.",tcopied:"நகலெடுக்கப்பட்டது!",short_:"சுருக்கம்",medium_:"நடுத்தரம்",long_:"நீளம்"}
+};
+let lang="en",drafts=[],cd=null;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const t=k=>T[lang][k]??T.en[k];
+
+function applyLang(){
+  document.documentElement.lang=lang;
+  $$("[data-i]").forEach(e=>e.textContent=t(e.dataset.i));
+  $("#en").setAttribute("aria-pressed",lang==="en");$("#ta").setAttribute("aria-pressed",lang==="ta");
+  progress();
+  $$(".dr").forEach((d,i)=>{d.querySelector("button").textContent=t("use");lab(i)});
+}
+function renderCats(){
+  $("#cats").innerHTML=CATS.map((c,i)=>`<details${i===0?" open":""}><summary><span>${c[0]}</span><b class="n" id="n${i}"></b></summary><div class="chips">${c[3].split("|").map((o,j)=>`<label class="chip"><input type="checkbox" data-c="${i}" data-j="${j}"><span>${o.slice(0,-1)}</span></label>`).join("")}</div></details>`).join("");
+}
+function gather(){
+  return CATS.map((c,i)=>{
+    const o=c[3].split("|"),sel=$$(`input[data-c="${i}"]:checked`).map(x=>o[x.dataset.j]);
+    if(!sel.length)return null;
+    return{s:c[1],pl:c[2],a:sel.map(x=>x.slice(0,-1)),p:sel.reduce((n,x)=>n+({"+":1,"-":-1}[x.slice(-1)]||0),0)};
+  }).filter(Boolean);
+}
+function progress(){
+  let n=0;
+  CATS.forEach((c,i)=>{const k=$$(`input[data-c="${i}"]:checked`).length,b=$("#n"+i);b.textContent=k;b.style.display=k?"inline":"none";if(k)n++});
+  $("#pf").style.width=n/CATS.length*100+"%";$("#pb").setAttribute("aria-valuenow",n);
+  $("#ptxt").textContent=`${n} / ${CATS.length} ${t("prog")}`;
+}
+
+/* ---------- local review generator: uses only what the customer selected or typed ---------- */
+const pick=a=>a[Math.random()*a.length|0];
+const shuf=a=>a.map(x=>[Math.random(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+const j=a=>a.length>1?a.slice(0,-1).join(", ")+" and "+a[a.length-1]:a[0];
+const cap=s=>s[0].toUpperCase()+s.slice(1),low=s=>s[0].toLowerCase()+s.slice(1);
+const be=c=>c.pl?"were":"was";
+const trim=s=>s.replace(/[\s.!?]+$/,"");
+const F=[
+ c=>`The ${c.s} ${be(c)} ${j(c.a)}.`,
+ c=>`I felt the ${c.s} ${be(c)} ${j(c.a)}.`,
+ c=>`${cap(c.s)}: ${j(c.a)}.`,
+ c=>`As for the ${c.s}, I'd say ${c.pl?"they were":"it was"} ${j(c.a)}.`
+];
+const B="Jeswanth Men's Fashion";
+const OPEN={
+ pos:[`I recently shopped at ${B} and had a positive experience.`,`Sharing my experience after shopping at ${B}.`,`Visited ${B} recently, here is my feedback.`],
+ neu:[`Here is my honest feedback after shopping at ${B}.`,`Sharing my experience from a recent visit to ${B}.`,`A few honest notes about my visit to ${B}.`],
+ neg:[`Honest feedback after my visit to ${B}.`,`Sharing my experience at ${B}, including a few things that could improve.`,`My honest review of ${B}.`]
+};
+const CLOSE={yes:["I would recommend this store.","Would recommend it to others.","I'd happily suggest this store."],maybe:["I'm not fully sure yet whether I'd recommend it."],no:["I wouldn't recommend this store right now."]};
+
+function build(len,sel,sent){
+  const rec=($("input[name=rec]:checked")||{}).value;
+  const k=len===1?pick([1,2]):len===2?pick([3,4]):99;
+  /* complaints are never dropped when a draft uses only some of the selections */
+  const neg=sel.filter(c=>c.p<0),rest=shuf(sel.filter(c=>c.p>=0));
+  const cs=shuf(neg.concat(rest.slice(0,Math.max(0,k-neg.length))));
+  let last=-1;
+  const body=cs.map((c,i)=>{
+    let f;do f=Math.random()*4|0;while(f===last&&cs.length>1);last=f;
+    let s=F[f](c);
+    if(i>0&&f===0&&Math.random()<.5)s=pick(["Also, ","Besides, "])+low(s);
+    return s;
+  });
+  const out=[];
+  if(len>1||Math.random()<.6)out.push(pick(OPEN[sent]));
+  out.push(...body);
+  if(rec)out.push(pick(CLOSE[rec]));
+  return out.join(" ");
+}
+function makeDrafts(){
+  const sel=gather(),any=$("input[name=rec]:checked");
+  if(!sel.length&&!any)return null;
+  const tot=sel.reduce((n,c)=>n+c.p,0),sent=tot>0?"pos":tot<0?"neg":"neu";
+  const mode=+$("input[name=len]:checked").value;
+  const plan=mode?Array(10).fill(mode):[1,1,1,2,2,2,2,3,3,3];
+  const seen=new Set(),res=[];
+  for(let tries=0;tries<80&&res.length<10;tries++){
+    const len=plan[res.length%plan.length],d=build(len,sel,sent);
+    if(d&&!seen.has(d)){seen.add(d);res.push(d)}
+  }
+  return res;
+}
+
+/* ---------- UI ---------- */
+const fit=e=>{e.style.height="auto";e.style.height=e.scrollHeight+"px"};
+function lab(i){
+  const ta=$("#d"+i);if(!ta)return;const n=ta.value.length;
+  const k=n<170?"short_":n<380?"medium_":"long_";
+  $("#cc"+i).textContent=`${t(k)} · ${n}/4000 ${t("chars")}`;
+}
+function show(){
+  const r=makeDrafts();
+  if(!r||!r.length){$("#err").textContent=t("empty");$("#out").style.display="none";return}
+  $("#err").textContent="";
+  $("#drafts").innerHTML=r.map((_,i)=>`<article class="dr"><div class="top"><span id="cc${i}"></span></div><textarea id="d${i}" maxlength="4000" aria-label="Draft ${i+1}"></textarea><button class="btn gold" data-u="${i}">${t("use")}</button></article>`).join("");
+  r.forEach((d,i)=>{const ta=$("#d"+i);ta.value=d;fit(ta);lab(i)});
+  $("#out").style.display="block";
+  $("#h-out").scrollIntoView({behavior:"smooth",block:"start"});
+}
+function toast(m){const e=$("#toast");e.textContent=m;e.classList.add("on");clearTimeout(toast.x);toast.x=setTimeout(()=>e.classList.remove("on"),1800)}
+async function copyText(txt){
+  try{await navigator.clipboard.writeText(txt);return true}catch(e){}
+  try{
+    const ta=document.createElement("textarea");ta.value=txt;ta.setAttribute("readonly","");ta.style.cssText="position:fixed;top:0;opacity:0";
+    document.body.appendChild(ta);ta.select();ta.setSelectionRange(0,txt.length);
+    const ok=document.execCommand("copy");ta.remove();return ok;
+  }catch(e){return false}
+}
+async function useDraft(i){
+  const txt=$("#d"+i).value.trim();
+  if(!txt){toast(t("none"));return}
+  const ok=await copyText(txt);
+  $("#prev").value=txt;
+  const dt=$("#dt");dt.textContent=ok?"✓ "+t("copied"):t("cfail");dt.className=ok?"ok":"bad";
+  if(!$("#dlg").open)$("#dlg").showModal();
+  if(!ok){$("#prev").focus();$("#prev").select();return}
+  toast(t("tcopied"));
+  let s=3;clearInterval(cd);
+  $("#cd").textContent=`${t("opening")} ${s}…`;
+  cd=setInterval(()=>{
+    s--;
+    if(s>0){$("#cd").textContent=`${t("opening")} ${s}…`;return}
+    clearInterval(cd);$("#cd").textContent="";
+    window.open(REVIEW_URL,"_blank","noopener"); /* if a popup blocker stops it, the button above still works */
+  },1000);
+}
+function clearAll(){
+  $$("input[type=checkbox],input[name=rec]").forEach(x=>x.checked=false);
+  $$("input[type=text],textarea").forEach(x=>{if(!x.closest("dialog"))x.value=""});
+  $("input[name=len][value='0']").checked=true;
+  $("#drafts").innerHTML="";$("#out").style.display="none";$("#err").textContent="";
+  progress();scrollTo({top:0,behavior:"smooth"});
+}
+
+renderCats();
+$("#cats").addEventListener("change",progress);
+$("#gen").onclick=show;$("#regen").onclick=show;$("#clr").onclick=clearAll;
+$("#drafts").addEventListener("click",e=>{const b=e.target.closest("[data-u]");if(b)useDraft(+b.dataset.u)});
+$("#drafts").addEventListener("input",e=>{if(e.target.matches("textarea")){fit(e.target);lab(+e.target.id.slice(1))}});
+$("#again").onclick=async()=>{const ok=await copyText($("#prev").value);toast(ok?t("tcopied"):t("cfail"))};
+$("#cls").onclick=()=>{clearInterval(cd);$("#cd").textContent="";$("#dlg").close()};
+$("#dlg").addEventListener("close",()=>{clearInterval(cd);$("#cd").textContent=""});
+$("#go").addEventListener("click",()=>clearInterval(cd));
+$("#en").onclick=()=>{lang="en";applyLang()};$("#ta").onclick=()=>{lang="ta";applyLang()};
+applyLang();
+if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+</script>
+</body>
+</html>
